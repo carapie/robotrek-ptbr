@@ -1,0 +1,47 @@
+﻿ROBOTREK - TRADUÇÃO PT-BR (patch)
+=================================
+
+Este pacote NÃO contém o jogo. Ele traz só a tradução, que você aplica
+na sua própria cópia da ROM original.
+
+
+ROM NECESSÁRIA
+--------------
+  Jogo ......: Robotrek (USA) - Super Nintendo
+  Tamanho ...: 1.572.864 bytes (1,5 MB)
+  CRC32 .....: 7AD4AADC
+  SHA-1 .....: E315830E71CC6DA91234813F70835D26802C0EA1
+
+  - Serve .sfc ou .smc. Com ou sem cabeçalho de 512 bytes, o aplicador
+    resolve sozinho.
+  - Não serve: ROM japonesa (Slapstick), versão europeia, ROM já
+    traduzida ou modificada, ou ROM ainda dentro do .zip (extraia antes).
+
+
+COMO APLICAR (Windows 10/11)
+----------------------------
+  1. Extraia esta pasta inteira em qualquer lugar.
+  2. Arraste a ROM original para cima do arquivo "APLICAR TRADUCAO.bat".
+     (Ou dê dois cliques no .bat: ele procura a ROM nesta pasta e, se não
+     achar, abre uma janela para você escolher.)
+  3. Pronto: "Robotrek (USA) PT-BR.sfc" é criado ao lado da ROM original.
+     A ROM original não é alterada.
+
+  Se o Windows mostrar um aviso azul (SmartScreen), clique em
+  "Mais informações" e depois em "Executar assim mesmo".
+
+  ROM traduzida correta: 2.162.688 bytes, CRC32 DECE6B3E.
+  O aplicador confere tudo isso sozinho e não grava nada se algo não bater.
+
+
+OBSERVAÇÕES
+-----------
+  - Use somente este aplicador. O patch tem formato próprio, e outros
+    programas (Flips, Lunar IPS, ROM Patcher) não conseguem aplicá-lo.
+  - Save states (F2/F4 do emulador) de outras versões não funcionam nesta.
+    Os saves normais do jogo (.srm), feitos pelo menu do próprio jogo,
+    funcionam.
+  - Conteúdo da pasta:
+      APLICAR TRADUCAO.bat ... o aplicador (é só clicar)
+      Robotrek_PTBR.bps ...... a tradução
+      ferramenta\ ............ código do aplicador (não precisa mexer)

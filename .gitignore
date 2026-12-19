@@ -1,0 +1,8 @@
+# Nunca publicar ROMs
+*.sfc
+*.smc
+*.swc
+*.fig
+*.zip
+*.srm
+*.state
