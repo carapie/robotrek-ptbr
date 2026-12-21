@@ -30,7 +30,7 @@ COMO APLICAR (Windows 10/11)
   Se o Windows mostrar um aviso azul (SmartScreen), clique em
   "Mais informações" e depois em "Executar assim mesmo".
 
-  ROM traduzida correta: 2.162.688 bytes, CRC32 DECE6B3E.
+  ROM traduzida correta: 2.162.688 bytes, CRC32 999C3825.
   O aplicador confere tudo isso sozinho e não grava nada se algo não bater.
 
 
